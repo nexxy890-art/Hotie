@@ -1,0 +1,7 @@
+[
+  { "id": "all", "label": "All", "keywords": [] },
+  { "id": "welcome", "label": "Welcome", "keywords": ["welcome", "wallkum"] },
+  { "id": "cute", "label": "Cute", "keywords": ["cute"] },
+  { "id": "love", "label": "Love", "keywords": ["love"] },
+  { "id": "attitude", "label": "Attitude", "keywords": ["attitude"] }
+]
