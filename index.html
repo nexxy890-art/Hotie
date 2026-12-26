@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#d45d79" />
+  <title>Hotie — Curated Visual Vault</title>
+
+  <meta name="description" content="Hotie — Curated Visual Vault. Welcome, Cute, Love & Attitude images in one warm, fast space." />
+  <link rel="icon" type="image/jpeg" href="./IMG-20261225-WA0000.jpg" />
+  <link rel="apple-touch-icon" href="./IMG-20261225-WA0000.jpg" />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="ambient-glow glow-a" aria-hidden="true"></div>
+  <div class="ambient-glow glow-b" aria-hidden="true"></div>
+
+  <audio id="bgMusic" src="./music.mp3" loop preload="metadata"></audio>
+
+  <div class="wrap">
+    <header class="shell">
+      <div class="brand">
+        <img
+          class="brand-logo"
+          src="./IMG-20261225-WA0000.jpg"
+          alt="Hotie Logo"
+          loading="eager"
+          decoding="sync"
+          fetchpriority="high"
+        />
+        <div>
+          <h1>Hot<span>ie</span></h1>
+          <p>Curated Image Vault • Favorites, Surprise &amp; Non-Stop Loop</p>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <span class="pill" id="countBadge">0 / 0</span>
+        <button class="btn secondary music-btn" id="musicBtn" type="button" aria-pressed="false">Music: Muted</button>
+        <button class="btn secondary" id="surpriseBtn" type="button">Surprise</button>
+        <button class="btn secondary" id="shareBtn" type="button">Share Vault</button>
+        <button class="btn secondary" id="settingsBtn" type="button">Settings</button>
+        <button class="btn" id="refreshBtn" type="button">Refresh</button>
+      </div>
+    </header>
+
+    <section class="vault-strip shell" aria-label="Vault overview">
+      <div class="stat-chip">
+        <span>Images</span>
+        <strong id="imgTotal">0</strong>
+      </div>
+      <div class="stat-chip">
+        <span>Favorites</span>
+        <strong id="favTotal">0</strong>
+      </div>
+      <div class="stat-chip">
+        <span>Batch</span>
+        <strong>5 / page</strong>
+      </div>
+      <div class="strip-note">Heart tap karein to save • Latest uploads upar dikhte hain.</div>
+    </section>
+
+    <section class="media-bar shell">
+      <div class="tabs" id="tabs"></div>
+      <button class="fav-tab" id="favViewBtn" type="button">Favorites ♥</button>
+    </section>
+
+    <section class="toolbar shell">
+      <div class="controls">
+        <div class="search-box">
+          <img
+            class="search-logo"
+            src="./IMG-20261225-WA0000.jpg"
+            alt=""
+            aria-hidden="true"
+            loading="eager"
+            decoding="sync"
+          />
+          <input class="input" id="searchInput" type="search" placeholder="Search Hotie images..." />
+        </div>
+        <div class="dd" id="ddSort"></div>
+      </div>
+    </section>
+
+    <section class="settings-panel shell" id="settingsPanel">
+      <div class="setting-item">
+        <span>Card Height</span>
+        <div class="dd" id="ddDensity"></div>
+      </div>
+      <div class="setting-item">
+        <span>Border Thickness</span>
+        <div class="dd" id="ddBorder"></div>
+      </div>
+      <div class="setting-item">
+        <span>Music Volume</span>
+        <input class="range-input" id="musicVolume" type="range" min="0" max="1" step="0.05" value="0.75" />
+      </div>
+      <div class="setting-item">
+        <span>Display</span>
+        <label class="check-row">
+          <input type="checkbox" id="showNamesCheck" checked />
+          Show file names
+        </label>
+      </div>
+      <div class="settings-actions">
+        <span class="save-note" id="saveNote"></span>
+        <button class="btn secondary" id="resetSettingsBtn" type="button">Reset</button>
+        <button class="btn" id="saveSettingsBtn" type="button">Save Settings</button>
+      </div>
+    </section>
+
+    <div class="status shell" id="status">Loading Hotie images...</div>
+    <main class="gallery" id="gallery"></main>
+
+    <div class="load-more-wrap">
+      <button class="btn load-more-btn" id="loadMoreBtn" type="button" style="display:none;">
+        Show 5 More
+      </button>
+    </div>
+
+    <footer>Hotie Vault • Clean Fresh Build • GitHub Pages</footer>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <div class="lightbox" id="lightbox">
+    <button class="lb-close" id="lbClose" type="button">&times;</button>
+    <img id="lbImg" src="" alt="Preview" />
+    <div class="lb-bar">
+      <button class="btn secondary" id="prevBtn" type="button">Prev</button>
+      <button class="btn secondary" id="lbFavBtn" type="button">♥ Save</button>
+      <button class="btn secondary" id="lbShareBtn" type="button">Share</button>
+      <button class="btn" id="lbDownload" type="button">Download</button>
+      <button class="btn secondary" id="nextBtn" type="button">Next</button>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
