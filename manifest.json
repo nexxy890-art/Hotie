@@ -1,0 +1,15 @@
+{
+  "name": "Hotie — Curated Visual Vault",
+  "short_name": "Hotie",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f7f0e8",
+  "theme_color": "#d45d79",
+  "icons": [
+    {
+      "src": "./IMG-20261225-WA0000.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
